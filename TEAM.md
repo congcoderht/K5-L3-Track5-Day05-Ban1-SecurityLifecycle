@@ -12,7 +12,7 @@ Trên fork công khai, dùng tên GitHub và để trống họ tên, MSSV. Ghi 
 |---:|---|---|---|---|
 | 1 | @thangdktd | | | Thắng phụ trách bộ nhận diện PII và chính sách che. Tổng hợp nội dung Ngày 2–4 vào Charter. |
 | 2 | @congcoderht | | | Công phụ trách ma trận truy cập và hoàn thiện lịch lưu giữ ở Chặng 3–4. Viết mục Ngày 5 trong Charter. |
-| 3 | @rollingthunder02 | | | Hoàng phụ trách lịch lưu giữ ở Chu trình 3 và chạy kiểm tra PII, che dữ liệu. Điền phiếu Checkpoint 1 và đối chiếu owner. |
+| 3 | @rollingthunder02 | Nguyễn Thế Hoàng|2A202603718 | Hoàng phụ trách lịch lưu giữ ở Chu trình 3 và chạy kiểm tra PII, che dữ liệu. Điền phiếu Checkpoint 1 và đối chiếu owner. |
 
 ## Vai trong ba chu trình và Lab 5
 
