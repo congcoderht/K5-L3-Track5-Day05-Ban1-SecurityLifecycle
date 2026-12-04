@@ -8,7 +8,7 @@
 
 | STT | Tên GitHub | Họ và tên (bản riêng) | MSSV (bản riêng) | Phần việc Checkpoint 1 |
 |---:|---|---|---|---|
-| 1 | | | | |
+| 1 |rollingthunder02 |Nguyễn Thế Hoàng |2A202603718 | |
 | 2 | | | | |
 
 ## Vai trong ba chu trình và Lab 5
