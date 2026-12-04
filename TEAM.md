@@ -30,10 +30,10 @@ Vai đổi sau mỗi chu trình: **Người gõ** (sửa file CSV, JSON), **Ngư
 
 Mỗi bạn sao chép mục dưới đây và ghi một việc cụ thể mình đã làm cùng một điều mình học được.
 
-### @ten-github
+### @rollingthunder02
 
-- Việc đã làm:
-- Điều học được:
+- **Việc đã làm.** Tôi phản biện bước kiểm tra phiếu CS-0917 lúc 18:20 trong tình huống Y09. Tôi chỉ ra rằng khách có thể lỡ hẹn 18:30 nếu Minh chưa xác nhận nhận phiếu và trưởng ca chưa giao rõ cho ai cập nhật. Tôi đề xuất trưởng ca chỉ định một người đang trực và ghi tên người đó trên phiếu.
+- **Điều học được.** Khi bàn giao khiếu nại, lời nhắc giúp phát hiện việc chậm. Để giữ đúng hẹn, phiếu cần ghi rõ người chịu trách nhiệm cập nhật cho khách. Người trực có thể dùng phiếu đã che để tiếp tục xử lý theo quyền được cấp.
 
 ### @thangdktd
 
