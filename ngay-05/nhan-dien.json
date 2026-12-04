@@ -1,5 +1,5 @@
 {
-  "_ghi_chu": "Bộ nhận diện khởi đầu: chỉ có EMAIL và SDT dạng đơn giản. Nhóm sửa SDT và thêm CCCD, BIEN_SO, STK, THE, HO_TEN, DIA_CHI. Mỗi bộ: loai, mau (danh sách regex Python), diem (0–1), ngu_canh (từ đứng trước làm tăng điểm), loai_tru (từ đứng trước làm giảm điểm), kiem_tra (luhn | ma_tinh_cccd | bỏ trống). Ghi nguồn của mỗi bộ vào ngay-05/lab-5.md.",
+  "_ghi_chu": "Ngưỡng và mẫu được kiểm trên tập dev. Xem nguồn và giới hạn tại lab-5.md.",
   "nguong": 0.5,
   "nhan_dien": [
     {
@@ -11,9 +11,61 @@
     },
     {
       "loai": "SDT",
-      "mau": ["\\b0\\d{9}\\b"],
-      "diem": 0.6,
+      "mau": [
+        "(?<![\\w+])0[35789][0-9][ .-]?[0-9]{3}[ .-]?[0-9]{4}(?!\\w)",
+        "(?<![\\w+])0[35789][0-9]{2}[ .-][0-9]{3}[ .-][0-9]{3}(?!\\w)",
+        "(?<!\\w)\\+84[ .-]?[35789][0-9][ .-]?[0-9]{3}[ .-]?[0-9]{4}(?!\\w)"
+      ],
+      "diem": 0.62,
       "ngu_canh": ["số điện thoại", "sđt", "gọi", "liên hệ"],
+      "loai_tru": ["stk", "tài khoản ngân hàng", "hotline", "mã giao dịch", "mã khuyến mãi"]
+    },
+    {
+      "loai": "CCCD",
+      "mau": ["\\b[0-9]{12}\\b"],
+      "diem": 0.55,
+      "ngu_canh": ["cccd", "căn cước", "định danh cá nhân"],
+      "loai_tru": ["stk", "tài khoản ngân hàng", "đơn khiếu nại", "mã giao dịch", "mã đơn"],
+      "kiem_tra": "ma_tinh_cccd"
+    },
+    {
+      "loai": "BIEN_SO",
+      "mau": ["\\b[1-9][0-9][A-Z][0-9]?[ -][0-9]{3}[. -]?[0-9]{2}\\b"],
+      "diem": 0.82,
+      "ngu_canh": ["xe", "biển số"],
+      "loai_tru": []
+    },
+    {
+      "loai": "STK",
+      "mau": ["\\b[0-9]{8,15}\\b"],
+      "diem": 0.25,
+      "them_khi_co_ngu_canh": 0.70,
+      "ngu_canh": ["stk", "tài khoản ngân hàng", "số tài khoản", "tài khoản nhận", "tài khoản thụ hưởng"],
+      "loai_tru": ["mã giao dịch", "mã đơn"],
+      "cua_so_ngu_canh": 36
+    },
+    {
+      "loai": "THE",
+      "mau": ["(?<!\\w)(?:[0-9]{16}|[0-9]{4}(?:[ -][0-9]{4}){3})(?!\\w)"],
+      "diem": 0.70,
+      "them_khi_co_ngu_canh": 0.25,
+      "ngu_canh": ["thẻ", "visa", "mastercard"],
+      "loai_tru": ["mã giao dịch", "mã đối soát"],
+      "kiem_tra": "luhn"
+    },
+    {
+      "loai": "HO_TEN",
+      "mau": ["\\b(?:Nguyễn|Trần|Lê|Phạm|Huỳnh|Hoàng|Đỗ|Ngô|Dương|Võ|Vũ|Bùi|Đặng|Phan|Trương|Đinh|Đoàn|Mai|Hồ|Đào|Lý|Tô)\\s+[A-ZÀ-ỸĐ][a-zà-ỹđ]+(?:\\s+[A-ZÀ-ỸĐ][a-zà-ỹđ]+){0,2}\\b"],
+      "diem": 0.25,
+      "ngu_canh": ["tài xế ", "khách ", "anh ", "chị ", "tên trên thẻ", "tên là ", "chủ tài khoản"],
+      "loai_tru": ["đón tôi ở ", "giao hàng tới "],
+      "cua_so_ngu_canh": 24
+    },
+    {
+      "loai": "DIA_CHI",
+      "mau": ["\\b(?:[Ss]ố|[Đđ]ịa chỉ:)\\s+[0-9]{1,4}(?:/[0-9]{1,4})?(?:\\s+(?:ngõ|hẻm|ngách)\\s+[0-9]{1,4})?\\s+(?:(?:đường|phố)\\s+)?[A-ZÀ-ỸĐ][a-zà-ỹđ]+(?:\\s+[A-ZÀ-ỸĐ][a-zà-ỹđ]+){0,5}\\b"],
+      "diem": 0.80,
+      "ngu_canh": ["đón", "giao", "địa chỉ"],
       "loai_tru": []
     }
   ]

@@ -1,11 +1,11 @@
 tap_du_lieu,thoi_han_thang,tinh_tu,can_cu,khi_het_han,owner,ghi_chu
-anh_cccd_tai_xe,,cuoi_nam_tao,,,,
-anh_khuon_mat_tai_xe,,cuoi_nam_tao,,,,
-chat_ho_tro,,cuoi_nam_tao,,,,
-chung_tu_thanh_toan,,cuoi_nam_tao,,,,
-chuyen_di,,cuoi_nam_tao,,,,
-diem_gps_tho,,cuoi_nam_tao,,,,
-du_lieu_gsht,,cuoi_nam_tao,,,,
-ghi_am_tong_dai,,cuoi_nam_tao,,,,
-hinh_anh_lai_xe,,cuoi_nam_tao,,,,
-log_dang_nhap,,cuoi_nam_tao,,,,
+anh_cccd_tai_xe,12,cuoi_nam_tao,Nghị định 356/2025/NĐ-CP Điều 4 khoản 1 điểm i xác định mức nhạy cảm; mục đích kiểm chứng eKYC; Pháp chế xác nhận khi nào có thể xóa ảnh và chỉ giữ kết quả xác minh,XOA,Trưởng khối Vận hành,Mốc mô phỏng cần đối chiếu tình trạng hồ sơ đang hoạt động và lệnh giữ trước khi xóa
+anh_khuon_mat_tai_xe,6,cuoi_nam_tao,Nghị định 356/2025/NĐ-CP Điều 4 khoản 1 điểm đ xác định mức nhạy cảm; mục đích đối chiếu đăng nhập; Pháp chế xác nhận quy tắc xóa ảnh cũ sau khi thay mẫu,XOA,Trưởng khối Vận hành,Kiểm tra phương thức đăng nhập thay thế và lệnh giữ
+chat_ho_tro,24,cuoi_nam_tao,Luật 19/2023/QH15 Điều 16 17 và 20; giải quyết khiếu nại; Pháp chế xác nhận phạm vi hồ sơ cần giữ lâu hơn,AN_DANH,Trưởng bộ phận Chăm sóc khách hàng,Chỉ giữ thống kê đã kiểm tra nguy cơ tái nhận diện; lệnh giữ bảo toàn bản gốc
+chung_tu_thanh_toan,120,cuoi_nam_tao,Nghị định 174/2016/NĐ-CP Điều 13 khoản 1 (chứng từ dùng trực tiếp để ghi sổ tối thiểu 10 năm),LUU_TRU_LANH,Trưởng khối Tài chính,Kho mã hóa có kiểm soát quyền và mốc tái duyệt; đối chiếu mốc tính theo Điều 15
+chuyen_di,36,cuoi_nam_tao,Nghị định 158/2024/NĐ-CP Điều 18 khoản 2 điểm c (hợp đồng điện tử tối thiểu 3 năm),AN_DANH,Trưởng khối Vận hành,Chỉ giữ thống kê đáp ứng kiểm tra tái nhận diện sau hạn và khi hết lệnh giữ
+diem_gps_tho,3,cuoi_nam_tao,Luật 19/2023/QH15 Điều 16 17 và 20; chẩn đoán sai lệch điểm đón; Pháp chế xác nhận thời hạn cho điểm GPS của app và phạm vi chứng cứ khiếu nại,XOA,Trưởng khối Vận hành,Nguồn app tài xế; tách dữ liệu hợp đồng và thiết bị GSHT
+du_lieu_gsht,12,cuoi_nam_tao,Thông tư 71/2024/TT-BCA Điều 11 khoản 5 (đơn vị vận tải tối thiểu 1 năm),XOA,Trưởng khối Vận hành,Bảo toàn dữ liệu thuộc lệnh giữ
+ghi_am_tong_dai,6,cuoi_nam_tao,Luật 19/2023/QH15 Điều 16 17 và 20; đối soát chất lượng và khiếu nại; Pháp chế xác nhận loại cuộc gọi cần giữ lâu hơn,XOA,Trưởng bộ phận Chăm sóc khách hàng,Bảo toàn âm thanh gốc khi có lệnh giữ
+hinh_anh_lai_xe,3,cuoi_nam_tao,Thông tư 71/2024/TT-BCA Điều 11 khoản 5 (đơn vị vận tải tối thiểu 3 tháng),XOA,Trưởng khối Vận hành,Áp dụng cho dữ liệu từ thiết bị ghi nhận hình ảnh người lái xe
+log_dang_nhap,12,cuoi_nam_tao,Nghị định 333/2026/NĐ-CP Điều 16 khoản 6 điểm c (bảo đảm truy xuất nhật ký thuộc phạm vi điều khoản ít nhất 12 tháng). Pháp chế xác nhận nghĩa vụ cụ thể đối với nhật ký nội bộ CaseCo,XOA,Trưởng khối Vận hành,Nhật ký liên quan sự cố điều tra được xử lý theo lệnh giữ

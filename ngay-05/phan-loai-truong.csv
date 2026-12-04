@@ -1,21 +1,21 @@
 bang,cot,lop,dlcn,can_cu,owner
-hanh_khach,ho_ten,,,,
-hanh_khach,so_dien_thoai,,,,
-hanh_khach,email,,,,
-hanh_khach,ngay_sinh,,,,
-hanh_khach,dong_y_tiep_thi,,,,
-chuyen_di,diem_don_vi_do_kinh_do,,,,
-chuyen_di,lich_su_chuyen,,,,
-chuyen_di,gia_cuoc_vnd,,,,
-thanh_toan,so_the_token,,,,
-thanh_toan,so_the_4_so_cuoi,,,,
-tai_xe,so_cccd,,,,
-tai_xe,anh_cccd,,,,
-tai_xe,anh_khuon_mat,,,,
-tai_xe,bien_so_xe,,,,
-tai_xe,so_tai_khoan_ngan_hang,,,,
-tai_xe,khai_bao_suc_khoe,,,,
-tai_xe,diem_danh_gia,,,,
-ho_tro,noi_dung_chat,,,,
-bao_cao,doanh_thu_theo_kenh_tuan,,,,
-cong_ty,bang_gia_cong_bo,,,,
+hanh_khach,ho_ten,MAT,co_ban,Nghị định 356/2025/NĐ-CP Điều 3 khoản 1 (họ tên),Trưởng bộ phận Chăm sóc khách hàng
+hanh_khach,so_dien_thoai,MAT,co_ban,Nghị định 356/2025/NĐ-CP Điều 3 khoản 7 (số điện thoại),Trưởng bộ phận Chăm sóc khách hàng
+hanh_khach,email,MAT,co_ban,Nghị định 356/2025/NĐ-CP Điều 3 khoản 4 (địa chỉ liên hệ),Trưởng bộ phận Chăm sóc khách hàng
+hanh_khach,ngay_sinh,MAT,co_ban,Nghị định 356/2025/NĐ-CP Điều 3 khoản 2 (ngày sinh),Trưởng bộ phận Chăm sóc khách hàng
+hanh_khach,dong_y_tiep_thi,MAT,co_ban,Nghị định 356/2025/NĐ-CP Điều 3 khoản 11 (cờ đồng ý gắn với hồ sơ),Trưởng Marketing
+chuyen_di,diem_don_vi_do_kinh_do,HAN_CHE,nhay_cam,Nghị định 356/2025/NĐ-CP Điều 4 khoản 1 điểm h (tọa độ gắn hành khách),Trưởng khối Vận hành
+chuyen_di,lich_su_chuyen,MAT,co_ban,Nghị định 356/2025/NĐ-CP Điều 3 khoản 11 (mã chuyến gắn với khách và thời gian). Tọa độ và tuyến chi tiết quản lý riêng,Trưởng khối Vận hành
+chuyen_di,gia_cuoc_vnd,NOI_BO,co_ban,Nghị định 356/2025/NĐ-CP Điều 3 khoản 11 (cước chuyến có thể gắn với hành khách). Quyền phân tích giới hạn ở bản tổng hợp,Trưởng khối Tài chính
+thanh_toan,so_the_token,HAN_CHE,nhay_cam,Nghị định 356/2025/NĐ-CP Điều 4 khoản 1 điểm k (mã giả danh của thông tin thẻ vẫn liên kết được với giao dịch),Trưởng khối Tài chính
+thanh_toan,so_the_4_so_cuoi,HAN_CHE,nhay_cam,Nghị định 356/2025/NĐ-CP Điều 4 khoản 1 điểm k (thông tin thẻ rút gọn gắn với hồ sơ thanh toán),Trưởng khối Tài chính
+tai_xe,so_cccd,HAN_CHE,co_ban,Nghị định 356/2025/NĐ-CP Điều 3 khoản 7 (số định danh có rủi ro lạm dụng cao),Trưởng khối Vận hành
+tai_xe,anh_cccd,HAN_CHE,nhay_cam,Nghị định 356/2025/NĐ-CP Điều 4 khoản 1 điểm i (ảnh thẻ căn cước),Trưởng khối Vận hành
+tai_xe,anh_khuon_mat,HAN_CHE,nhay_cam,Nghị định 356/2025/NĐ-CP Điều 4 khoản 1 điểm đ (ảnh xử lý để đối chiếu sinh trắc học),Trưởng khối Vận hành
+tai_xe,bien_so_xe,MAT,co_ban,Nghị định 356/2025/NĐ-CP Điều 3 khoản 7 (biển số gắn với tài xế),Trưởng khối Vận hành
+tai_xe,so_tai_khoan_ngan_hang,HAN_CHE,co_ban,Nghị định 356/2025/NĐ-CP Điều 3 khoản 11 (số tài khoản nhận tiền gắn tài xế). Pháp chế xác nhận khi hồ sơ có thêm dữ liệu thuộc Điều 4 khoản 1 điểm k,Trưởng khối Tài chính
+tai_xe,khai_bao_suc_khoe,HAN_CHE,nhay_cam,Nghị định 356/2025/NĐ-CP Điều 4 khoản 1 điểm d (tình trạng sức khỏe),Trưởng khối Vận hành
+tai_xe,diem_danh_gia,MAT,co_ban,Nghị định 356/2025/NĐ-CP Điều 3 khoản 11 (điểm gắn với hồ sơ tài xế),Trưởng khối Vận hành
+ho_tro,noi_dung_chat,HAN_CHE,nhay_cam,Nghị định 356/2025/NĐ-CP Điều 4 khoản 1 điểm c (văn bản gốc có thể chứa thông tin riêng tư và bí mật cá nhân),Trưởng bộ phận Chăm sóc khách hàng
+bao_cao,doanh_thu_theo_kenh_tuan,NOI_BO,khong,Số liệu tổng hợp theo kênh và tuần,Trưởng khối Tài chính
+cong_ty,bang_gia_cong_bo,CONG_KHAI,khong,Bảng giá đã được phê duyệt công bố,Trưởng khối Tài chính
