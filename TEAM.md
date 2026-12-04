@@ -32,8 +32,8 @@ Mỗi bạn sao chép mục dưới đây và ghi một việc cụ thể mình 
 
 ### @rollingthunder02
 
-- **Việc đã làm.** Tôi phản biện bước kiểm tra phiếu CS-0917 lúc 18:20 trong tình huống Y09. Tôi chỉ ra rằng khách có thể lỡ hẹn 18:30 nếu Minh chưa xác nhận nhận phiếu và trưởng ca chưa giao rõ cho ai cập nhật. Tôi đề xuất trưởng ca chỉ định một người đang trực và ghi tên người đó trên phiếu.
-- **Điều học được.** Khi bàn giao khiếu nại, lời nhắc giúp phát hiện việc chậm. Để giữ đúng hẹn, phiếu cần ghi rõ người chịu trách nhiệm cập nhật cho khách. Người trực có thể dùng phiếu đã che để tiếp tục xử lý theo quyền được cấp.
+- **Việc đã làm.** Tôi phụ trách lập lịch lưu giữ cho 10 tập dữ liệu ở Chu trình 3. Ở Chặng 1–2, tôi chạy kiểm tra bộ nhận diện trên tập dev, ghi kết quả F1 và xuất bản chat đã che.
+- **Điều học được.** F1 trên tập dev giúp đánh giá bộ nhận diện trong lúc chỉnh cấu hình. Khi kiểm tra lịch lưu giữ, dữ liệu dù đã hết hạn vẫn phải được bảo toàn nếu lệnh giữ pháp lý còn hiệu lực.
 
 ### @thangdktd
 
