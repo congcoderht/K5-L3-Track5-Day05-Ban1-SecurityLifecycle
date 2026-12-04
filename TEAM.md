@@ -1,7 +1,7 @@
 # TEAM · Track 5 · Day 05
 
-- **Tên nhóm**
-- **Lớp**
+- **Tên nhóm** Ban1
+- **Lớp** Track5-LV3
 - **Nhóm chấm chéo Checkpoint 1 của chúng tôi**
 
 ## Thành viên
@@ -11,7 +11,7 @@ Trên fork công khai, dùng tên GitHub và để trống họ tên, MSSV. Ghi 
 | STT | Tên GitHub | Họ và tên | MSSV | Phân công |
 |---:|---|---|---|---|
 | 1 | @thangdktd | | | Thắng phụ trách bộ nhận diện PII và chính sách che. Tổng hợp nội dung Ngày 2–4 vào Charter. |
-| 2 | @congcoderht | | | Công phụ trách ma trận truy cập và hoàn thiện lịch lưu giữ ở Chặng 3–4. Viết mục Ngày 5 trong Charter. |
+| 2 | @congcoderht | Trương Việt Công | 2A202603585 | Công phụ trách ma trận truy cập và hoàn thiện lịch lưu giữ ở Chặng 3–4. Viết mục Ngày 5 trong Charter. |
 | 3 | @rollingthunder02 | Nguyễn Thế Hoàng|2A202603718 | Hoàng phụ trách lịch lưu giữ ở Chu trình 3 và chạy kiểm tra PII, che dữ liệu. Điền phiếu Checkpoint 1 và đối chiếu owner. |
 
 ## Vai trong ba chu trình và Lab 5
@@ -34,3 +34,9 @@ Mỗi bạn sao chép mục dưới đây và ghi một việc cụ thể mình 
 
 - Việc đã làm:
 - Điều học được:
+
+
+### @congcoderht
+
+- **Việc đã làm** — Mình điền và rà ma trận truy cập cho bốn vai trò, phối hợp hoàn thiện lịch lưu giữ ở Chặng 4 và soạn mục “Phân loại, truy cập và vòng đời” trong Charter.
+- **Điều học được** — RBAC xác định quyền theo vai trò. ABAC kiểm tra điều kiện của từng yêu cầu, chẳng hạn như có ticket và đang trong ca. Khi thiếu một điều kiện bắt buộc, yêu cầu bị từ chối dù người dùng có đúng vai trò.
