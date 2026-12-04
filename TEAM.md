@@ -6,10 +6,13 @@
 
 ## Thành viên
 
-| STT | Tên GitHub | Họ và tên (bản riêng) | MSSV (bản riêng) | Phần việc Checkpoint 1 |
+Trên fork công khai, dùng tên GitHub và để trống họ tên, MSSV. Ghi phần việc ở Lab 5 và Checkpoint 1 vào cột Phân công.
+
+| STT | Tên GitHub | Họ và tên | MSSV | Phân công |
 |---:|---|---|---|---|
-| 1 |rollingthunder02 |Nguyễn Thế Hoàng |2A202603718 | |
-| 2 | | | | |
+| 1 | @thangdktd | | | Thắng phụ trách bộ nhận diện PII và chính sách che. Tổng hợp nội dung Ngày 2–4 vào Charter. |
+| 2 | @congcoderht | | | Công phụ trách ma trận truy cập và hoàn thiện lịch lưu giữ ở Chặng 3–4. Viết mục Ngày 5 trong Charter. |
+| 3 | @rollingthunder02 | | | Hoàng phụ trách lịch lưu giữ ở Chu trình 3 và chạy kiểm tra PII, che dữ liệu. Điền phiếu Checkpoint 1 và đối chiếu owner. |
 
 ## Vai trong ba chu trình và Lab 5
 
@@ -17,16 +20,17 @@ Vai đổi sau mỗi chu trình: **Người gõ** (sửa file CSV, JSON), **Ngư
 
 | Phần | Người gõ | Người đọc | Người chạy |
 |---|---|---|---|
-| Chu trình 1 · phân loại | | | |
-| Chu trình 2 · truy cập | | | |
-| Chu trình 3 · bảo vệ và vòng đời | | | |
-| Lab 5 | | | |
+| Chu trình 1 · phân loại | Thắng | Công | Hoàng |
+| Chu trình 2 · truy cập | Công | Hoàng | Thắng |
+| Chu trình 3 · bảo vệ và vòng đời | Hoàng | Thắng | Công |
+| Lab 5 · Chặng 1–2 (nhận diện và che PII) | Thắng | Công | Hoàng |
+| Lab 5 · Chặng 3–4 (truy cập và lưu giữ) | Công | Hoàng | Thắng |
 
 ## INDIVIDUAL
 
 Mỗi bạn sao chép mục dưới đây và ghi một việc cụ thể mình đã làm cùng một điều mình học được.
 
-### <Tên GitHub>
+### @ten-github
 
 - Việc đã làm:
 - Điều học được:
