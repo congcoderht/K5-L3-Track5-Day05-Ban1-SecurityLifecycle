@@ -35,6 +35,10 @@ Mỗi bạn sao chép mục dưới đây và ghi một việc cụ thể mình 
 - Việc đã làm:
 - Điều học được:
 
+### @thangdktd
+
+- Việc đã làm: Tham gia phân loại dữ liệu theo hai trục, rà soát ma trận quyền truy cập, phân tích tình huống Y09 và đề xuất phương án bàn giao phiếu khiếu nại bằng dữ liệu đã che, bảo đảm bảo mật và thời hạn phản hồi khách hàng.
+- Điều học được: Phân biệt mức mật nội bộ với phân loại dữ liệu cá nhân theo pháp luật; hiểu rằng quyền truy cập phải dựa trên mục đích, đặc quyền tối thiểu và điều kiện nghiệp vụ. Từ chối quyền truy cập không đồng nghĩa với từ chối trách nhiệm xử lý công việc.
 
 ### @congcoderht
 
